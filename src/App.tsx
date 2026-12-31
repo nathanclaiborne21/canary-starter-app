@@ -1,12 +1,12 @@
 import { useState, type FormEvent } from "react";
-import { useSaved } from "./storage";
+import { useStoredList } from "./storage";
 
 const APP_NAME = "Canary Starter App";
 
 type Item = { id: number; text: string; done: boolean };
 
 export function App() {
-  const [items, setItems] = useSaved<Item[]>("items", []);
+  const [items, setItems] = useStoredList<Item[]>("items", []);
   const [text, setText] = useState("");
 
   const add = (event: FormEvent) => {
