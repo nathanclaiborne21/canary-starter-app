@@ -20,7 +20,7 @@ export function App() {
   const remove = (id: number) => setItems(items.filter((item) => item.id !== id));
 
   const left = items.filter((item) => !item.done).length;
-  const summary = items.length === 0 ? "Nothing here yet" : left === 0 ? "All done" : `${left} to go`;
+  const summary = items.length === 0 ? "Add your first thing below" : left === 0 ? "All done" : `${left} to go`;
 
   return (
     <main>
