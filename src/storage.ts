@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
  * Like useState, but the value is still there the next time the app opens. It
  * lives on this phone only: nothing here is shared with other phones or people.
  */
-export function useKept<T>(key: string, initial: T) {
+export function useSaved<T>(key: string, initial: T) {
   const [value, setValue] = useState<T>(() => {
     try {
       const saved = localStorage.getItem(key);
